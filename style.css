@@ -1,0 +1,7 @@
+.container { font-family: Arial, sans-serif; width: 320px; padding: 12px; }
+.container h2 { font-size: 16px; margin: 0 0 8px 0; }
+.container label { display:block; margin-top:8px; font-size:12px; }
+.container input, .container select { width:100%; padding:6px; margin-top:4px; box-sizing:border-box; }
+.row { display:flex; gap:8px; margin-top:10px; }
+.row button { flex:1; padding:8px; }
+.note { font-size:11px; color:#666; margin-top:8px; }
